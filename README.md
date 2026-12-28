@@ -1,6 +1,7 @@
 # Валидатор данных (Java)
 
 [![hexlet-check](https://github.com/nana-mochi/qa-auto-engineer-java-project-78/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/nana-mochi/qa-auto-engineer-java-project-78/actions)
+[![MyTest](https://github.com/nana-mochi/qa-auto-engineer-java-project-78/actions/workflows/gradle.yml/badge.svg?branch=main)](https://github.com/nana-mochi/qa-auto-engineer-java-project-78/actions/workflows/gradle.yml)
 
 Создание собственной библиотеки для проверки корректности (валидации) данных – отличный способ прокачать навыки проектирования кода, в особенности, объектно-ориентированной архитектуры. Создание правильных иерархий классов, расширяемая архитектура, применение принципов SOLID, использование fluent-интерфейса – все это предстоит делать в проекте
 
